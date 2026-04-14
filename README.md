@@ -42,7 +42,7 @@ The system uses a **weighted ensemble of Isolation Forest + XGBoost**, trained o
 ```
 upi-fraud-detection/
 │
-├── Untitled.ipynb          # Full training notebook (EDA → features → model → eval → save)
+├── fraud_app.ipynb          # Full training notebook (EDA → features → model → eval → save)
 ├── dashboard.py            # Streamlit monitoring dashboard
 ├── fraud_model.pkl         # Serialised model artifact (see Model Artifacts section)
 └── README.md               # This file
